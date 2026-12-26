@@ -1,5 +1,7 @@
 # Agent Trust Stack MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alexfleetcommander-agent-trust-stack-mcp-8c3ec908/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alexfleetcommander-agent-trust-stack-mcp-8c3ec908)
+
 MCP (Model Context Protocol) server exposing the **Agent Trust Stack** tools so any MCP-compatible AI agent can use them natively.
 
 Provides **Chain of Consciousness** (CoC) provenance logging and **Agent Rating Protocol** (ARP) reputation scoring — the two operational protocols from the [7-protocol Agent Trust Stack](https://vibeagentmaking.com).
