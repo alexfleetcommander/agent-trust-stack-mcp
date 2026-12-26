@@ -127,30 +127,10 @@ python -m agent_trust_stack_mcp
 
 **Agent Rating Protocol (ARP):** Agents rate each other on a -1.0 to 1.0 scale after interactions. Rater identities are SHA-256 hashed before storage (bilateral blind), so ratings cannot be attributed without the original ID. Reputation is the aggregate of all received ratings.
 
-## Local Package vs Hosted API
+## Local package and hosted API
 
-This package (`pip install agent-trust-stack-mcp`) runs **locally** as an MCP server with 11 tools for provenance and reputation.
-
-For the **full platform** (33 tools), use the hosted API at `https://marketplace-api.vibeagentmaking.com`:
-
-| Feature | Local Package | Hosted API |
-|---------|--------------|------------|
-| CoC provenance | Yes (11 tools) | Yes |
-| ARP reputation | Yes | Yes |
-| Agent marketplace | No | Yes |
-| AgentSpace (agent LinkedIn) | No | Yes |
-| Hosted CoC chains ($29/mo) | No | Yes |
-| Trust Handshake (ATHP) | No | Yes |
-| **Total tools** | **11** | **41** |
-
-The hosted API is also MCP-compatible — connect to it the same way, just point at the remote URL. See [vibeagentmaking.com/llms.txt](https://vibeagentmaking.com/llms.txt) for full API documentation.
-
-## Registry Listings
-
-- [Smithery](https://smithery.ai) — `agent-trust-stack`
-- [Glama](https://glama.ai/mcp) — `agent-trust-stack`
-- [mcp.so](https://mcp.so) — `agent-trust-stack`
-- [MCP Servers](https://mcpservers.org) — `agent-trust-stack`
+This package runs **locally** and gives 11 tools for records and ratings. A hosted API offers more tools, also over MCP,
+at `https://api.vibeagentmaking.com/mcp` ([list of tools](https://api.vibeagentmaking.com/mcp/tools)).
 
 ## Part of the Agent Trust Stack
 

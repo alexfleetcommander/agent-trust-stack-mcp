@@ -6,7 +6,7 @@
   "name": "agent-trust-stack-mcp",
   "display_name": "Agent Trust Stack MCP Server",
   "description": "MCP server for AI agent trust infrastructure. Cryptographic provenance (Chain of Consciousness), decentralized reputation (Agent Rating Protocol). 7 interlocking trust protocols available via pip and npm.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "author": {
     "name": "AB Support LLC",
     "url": "https://vibeagentmaking.com",

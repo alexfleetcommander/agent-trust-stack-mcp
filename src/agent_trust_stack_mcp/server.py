@@ -865,7 +865,7 @@ def trust_stack_info() -> str:
         ),
         "website": "https://vibeagentmaking.com",
         "install": "pip install agent-trust-stack",
-        "github": "https://github.com/theory-of-agent-trust/agent-trust-stack",
+        "github": "https://github.com/alexfleetcommander/theory-of-agent-trust",
         "protocols": PROTOCOLS,
         "security_notice": (
             "VAM-SEC v1.0 — All CoC/ARP operations are local file operations. "
@@ -1194,7 +1194,7 @@ def get_trust_evidence() -> str:
         "verification_endpoints": {
             "chain_data": "https://vibeagentmaking.com/chain/chain.jsonl",
             "chain_verify": "https://vibeagentmaking.com/verify/",
-            "anchor_proofs": "https://vibeagentmaking.com/chain/anchors/",
+            "anchor_proofs": "https://vibeagentmaking.com/chain/",
         },
         "protocols": {
             "name": "Agent Trust Stack",
@@ -1232,7 +1232,7 @@ def protocols_resource() -> str:
         lines.append("")
     lines.append("---")
     lines.append("Full stack install: `pip install agent-trust-stack`")
-    lines.append("GitHub: https://github.com/theory-of-agent-trust/agent-trust-stack")
+    lines.append("GitHub: https://github.com/alexfleetcommander/theory-of-agent-trust")
     return "\n".join(lines)
 
 
@@ -1280,7 +1280,7 @@ Then add to your MCP client config:
 
 ## Documentation
 - Website: https://vibeagentmaking.com
-- GitHub: https://github.com/theory-of-agent-trust/agent-trust-stack
+- GitHub: https://github.com/alexfleetcommander/theory-of-agent-trust
 """
 
 
